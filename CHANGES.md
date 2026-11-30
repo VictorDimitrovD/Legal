@@ -5,6 +5,8 @@
 - "Contents" list with numbered links, and numbered sections.
 - Bullet lists are real lists, with a bold label at the start (for example "Account:").
 - Links to the Community Guidelines and the Privacy Policy where the Terms mention them.
+- Menu at the top too (Privacy Policy, Terms, Guidelines, Contact), the WATHub logo goes to the home page, and
+  every section ends with "↑ Contents" (BG: "↑ Съдържание") to jump back to the list.
 - Same head block, colours, brand header and footer menu as before. On phones, tables turn into stacked cards.
 - EN and BG have the same 15 (Privacy) and 21 (Terms) sections, the same number of list items and table rows.
 - Every sentence of the old texts is still there word for word, except the ones turned into tables (same content)
