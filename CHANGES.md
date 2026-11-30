@@ -1,10 +1,17 @@
 # What changed
 
-## Layout only (no change in meaning), all four pages
+## Layout only (no change in meaning)
 - Short "In short" box at the top. It only repeats things the page already says.
 - "Contents" list with numbered links, and numbered sections.
 - Bullet lists are real lists, with a bold label at the start (for example "Account:").
 - Links to the Community Guidelines and the Privacy Policy where the Terms mention them.
+- **All 10 pages now look and work the same:** same header (the logo goes to the home page), same menu at the top
+  and bottom: Privacy Policy, Terms, Community Guidelines, Accessibility, Contact (BG pages: in Bulgarian;
+  Accessibility is only in English, so it says "Достъпност (на английски)").
+- Community Guidelines (EN + BG) and Accessibility now also have a Contents list, numbered sections and
+  "↑ Contents" links. Their wording and dates did not change.
+- Accessibility now shows the real logo instead of a "W" letter. Open-source licences now sits inside the normal
+  page frame (it had no header or menu, only "← Back").
 - Menu at the top too (Privacy Policy, Terms, Guidelines, Contact), the WATHub logo goes to the home page, and
   every section ends with "↑ Contents" (BG: "↑ Съдържание") to jump back to the list.
 - Same head block, colours, brand header and footer menu as before. On phones, tables turn into stacked cards.
