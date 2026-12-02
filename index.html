@@ -44,7 +44,10 @@ html{scroll-padding-top:62px}
 .st > div > div:first-child > p:first-child{margin:0 !important;padding-left:42px;min-height:30px;display:flex;align-items:center;font-size:14px !important}
 .st h3{font-size:19px !important;line-height:1.2 !important}
 .st > div > div:first-child > p:last-child{font-size:14px !important;line-height:1.45 !important}
-.st .rp{width:136px;border-width:5px;border-radius:24px;padding-top:8px}
+.st{padding-bottom:0 !important;overflow:hidden;display:flex;flex-direction:column}
+.st > div{flex:1;display:flex !important;flex-direction:column;justify-content:space-between}
+.st .rp{width:186px;height:290px;border-width:6px;border-bottom:none;border-radius:30px 30px 0 0;padding-top:10px;box-shadow:none;position:relative;margin-bottom:0}
+.st .rp::after{content:"";position:absolute;left:0;right:0;bottom:0;height:36px;background:linear-gradient(rgba(11,17,32,0),#0b1120)}
 .swipe{margin-top:-2px !important}
 .swipe{display:flex !important}
 }
