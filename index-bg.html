@@ -34,10 +34,18 @@ html{scroll-behavior:smooth;scroll-padding-top:80px;color-scheme:dark}
 .steps::-webkit-scrollbar{display:none}
 .st{flex:0 0 86%;scroll-snap-align:center;scroll-snap-stop:always;padding:22px 18px 24px !important;background:#0b1120;border:1px solid #1e2b42;border-radius:24px;box-sizing:border-box}
 .nb{position:static !important;box-shadow:none !important;margin-bottom:12px}
-.st .rp{width:186px;border-width:6px;border-radius:32px;padding-top:14px}
-.st h3{font-size:23px !important}
-.st p{font-size:15px !important;line-height:1.5 !important}
-.st > div{gap:18px !important}
+html{scroll-padding-top:62px}
+.howin{padding:22px 24px 40px !important;gap:14px !important}
+.howh{font-size:23px !important;line-height:1.15 !important}
+.st{position:relative;padding:14px 14px 16px !important}
+.nb{position:absolute !important;left:14px !important;top:14px !important;width:30px !important;height:30px !important;font-size:14px !important;margin:0 !important}
+.st > div{gap:10px !important}
+.st > div > div:first-child{gap:6px !important}
+.st > div > div:first-child > p:first-child{margin:0 !important;padding-left:42px;min-height:30px;display:flex;align-items:center;font-size:14px !important}
+.st h3{font-size:19px !important;line-height:1.2 !important}
+.st > div > div:first-child > p:last-child{font-size:14px !important;line-height:1.45 !important}
+.st .rp{width:136px;border-width:5px;border-radius:24px;padding-top:8px}
+.swipe{margin-top:-2px !important}
 .swipe{display:flex !important}
 }
 </style></head>
@@ -88,8 +96,8 @@ html{scroll-behavior:smooth;scroll-padding-top:80px;color-scheme:dark}
 </section>
 
 <section id="how" style="background: #0f1a2e; border-top: 1px solid #1a2539; border-bottom: 1px solid #1a2539">
-  <div style="max-width: 1080px; margin: 0 auto; padding: 100px 24px; display: flex; flex-direction: column; gap: 64px">
-    <h2 style="margin: 0; font-weight: 800; font-size: clamp(32px, 4vw, 48px); line-height: 1.08; letter-spacing: -0.02em; color: #f8fafc; max-width: 16em">Вашето лято, стъпка по стъпка</h2>
+  <div class="howin" style="max-width: 1080px; margin: 0 auto; padding: 100px 24px; display: flex; flex-direction: column; gap: 64px">
+    <h2 class="howh" style="margin: 0; font-weight: 800; font-size: clamp(32px, 4vw, 48px); line-height: 1.08; letter-spacing: -0.02em; color: #f8fafc; max-width: 16em">Вашето лято, стъпка по стъпка</h2>
     <div style="position: relative">
     <div class="tl" aria-hidden="true" style="position: absolute; left: 19px; top: 20px; bottom: 20px; border-left: 2px dashed #24415f"></div>
     <ol class="steps" style="position: relative; margin: 0; padding: 0">
