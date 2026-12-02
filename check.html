@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Security check · WATHub</title>
+<!-- Only the WATHub app opens this page: it runs Cloudflare Turnstile (the bot check
+     on email sign-up, sign-in and password reset, see the Privacy Policy) and hands
+     the one-time token back to the app. The site key below is public by design. -->
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?onload=start&render=explicit" async defer></script>
+<style>
+html,body{margin:0;height:100%;background:transparent;color:#94a3b8;font:14px -apple-system,system-ui,sans-serif}
+body{display:flex;align-items:center;justify-content:center}
+#note{display:none;padding:16px;text-align:center}
+</style>
+</head><body>
+<div id="box"></div>
+<p id="note">This page is used by the WATHub app for its security check.</p>
+<script>
+var SITE_KEY = "0x4AAAAAAF8-zJiGlZPH-pd2";
+var inApp = !!window.ReactNativeWebView;
+var tries = 0;
+var widget = null;
+function send(m){ if (inApp) window.ReactNativeWebView.postMessage(JSON.stringify(m)); }
+function start(){
+  if (!inApp) { document.getElementById("note").style.display = "block"; return; }
+  widget = turnstile.render("#box", {
+    sitekey: SITE_KEY,
+    theme: "dark",
+    callback: function(token){ send({ type: "token", token: token }); },
+    // A failed attempt gets two quiet retries before we tell the app
+    "error-callback": function(){
+      tries += 1;
+      if (tries <= 2) { setTimeout(function(){ turnstile.reset(widget); }, 800); return true; }
+      send({ type: "error" });
+      return true;
+    },
+    "expired-callback": function(){ turnstile.reset(widget); }
+  });
+}
+</script>
+</body></html>
